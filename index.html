@@ -1,0 +1,153 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday My Favourite ❤️</title>
+
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ padding:20px;
+ min-height:100vh;
+ background:linear-gradient(135deg,#fff,#ffe6ef,#fff8fb);
+ font-family:Georgia,serif;
+ text-align:center;
+ color:#80566b;
+}
+.container{
+ max-width:500px;
+ margin:25px auto;
+ padding:25px 18px;
+ background:#ffffffeb;
+ border-radius:25px;
+ box-shadow:0 5px 25px #eac6d8;
+}
+h1{color:#d47b9e}
+h2{color:#c77d9d}
+.flowers{font-size:32px;margin:15px}
+button{
+ display:block;
+ width:85%;
+ margin:15px auto;
+ padding:14px;
+ border:0;
+ border-radius:30px;
+ background:#e9a3bd;
+ color:white;
+ font-size:16px;
+ cursor:pointer;
+}
+button:active{transform:scale(.96)}
+.message{
+ display:none;
+ text-align:left;
+ line-height:1.9;
+ font-size:15px;
+ white-space:pre-line;
+}
+#surprise,#love{
+ display:none;
+ padding:15px;
+ line-height:1.8;
+ color:#d16e99;
+ font-size:20px;
+}
+.heart{
+ position:fixed;
+ bottom:-30px;
+ animation:float 5s linear forwards;
+ pointer-events:none;
+}
+@keyframes float{
+ to{transform:translateY(-110vh) rotate(360deg);opacity:0}
+}
+.footer{color:#c88aa5;font-size:14px}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<div class="flowers">🤍🌸🤍</div>
+<h1>Happy Birthday! 🎂</h1>
+<h2>My Favourite Person ❤️</h2>
+<p>A special day for my special person 🥹</p>
+
+<div class="flowers">🌷🦋🌷</div>
+
+<button onclick="openLetter()">💌 Open Your Birthday Letter</button>
+
+<div class="message" id="letter">
+Happy birthday my favourite parson...🌸♥️
+
+Thank you amr life o awar  lagi tmra bahut-bahut thanks. 🫶🏻🤍
+
+Aij kur din amr lagi sab taki sundor din or maja ekta, karon  aij o manus or  birthday ja amr lagi pura duniya ❤️ Tumi amr sab taki boro khushi, amr  sukoon r  amr life or sabse keemti tohfa . 🥹🌷
+
+Allah a tumra  sob somoy khushi, bla r sobtat kamyabi, sukoon r sob din khushi takbar lagi hazaar karon deta inshallah.
+
+Ami dua kori  tmr sob shopon pura ouk  . 🤍🌼
+
+Ami sai amr sobtat khushi ouk ba dukh ouk amra loga taki, amra bujitai sob somoy  r amr zindagi ra aro sundor banai tai kuno kichu oila amra sariya jaitai na kuno din o🌸 life o  jasta oijauk , ami sob somoy tumr loga  takmu . 🤝❤️
+
+Tmi amr  favourite person , amr sukoon , amr   forever love o. 🥹💗
+
+Once again, Happy Birthday amr shuna . 🎂💝
+
+I Love You Forever my future wife . ❤️🌸
+</div>
+
+<button onclick="showSurprise()">🎁 Click For Surprise</button>
+
+<div id="surprise">
+🌸 You are my favourite person! 🌸
+<br>May Allah bless you always. 🤍
+<br>Keep smiling! 🥹💗
+</div>
+
+<button onclick="showLove()">❤️ One More Surprise</button>
+
+<div id="love">
+I Love You Forever! ❤️
+<br>You are a beautiful part of my world. 🌍
+<br>Always Stay Happy! 🌷
+</div>
+
+<div class="flowers">🤍🌷🤍</div>
+<p class="footer">Made with love, just for you ❤️</p>
+
+</div>
+
+<script>
+function openLetter(){
+ document.getElementById("letter").style.display="block";
+}
+
+function showSurprise(){
+ document.getElementById("surprise").style.display="block";
+ hearts();
+}
+
+function showLove(){
+ document.getElementById("love").style.display="block";
+ hearts();
+}
+
+function hearts(){
+ for(let i=0;i<15;i++){
+  let h=document.createElement("div");
+  h.className="heart";
+  h.innerHTML=["❤️","🤍","🌸","💗"][i%4];
+  h.style.left=Math.random()*95+"vw";
+  h.style.fontSize="25px";
+  document.body.appendChild(h);
+  setTimeout(()=>h.remove(),5000);
+ }
+}
+</script>
+
+</body>
+</html>
